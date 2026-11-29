@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隱私權政策｜YouOwn 帳單管家（iOS）</title>
-<meta name="description" content="YouOwn 帳單管家 iOS App 的隱私權政策：說明使用哪些 Google 權限、帳單與發票如何在手機上處理、資料存放在哪裡，以及如何撤銷授權與刪除資料。">
+<title>隱私權政策｜YouOwn 帳單管家</title>
+<meta name="description" content="YouOwn 帳單管家的隱私權政策（iOS App 與 Android 封測版）：說明使用哪些 Google 權限、帳單與發票如何在手機上處理、資料存放在哪裡，以及如何撤銷授權與刪除資料。">
 <link rel="canonical" href="https://youown.app/bills/privacy/">
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#eee2d3">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,7 @@ header{position:relative}
 </header>
 <main class="doc">
 <h1 class="serif">隱私權政策</h1>
-<p class="date">適用於 <b>YouOwn 帳單管家 iOS App</b>。生效日期：2026 年 11 月 14 日，最後更新：2026 年 11 月 21 日。</p>
+<p class="date">適用於 <b>YouOwn 帳單管家 iOS App</b>，以及 <b>Android 封測版</b>（見「Android 封測版」一節）。生效日期：2026 年 11 月 14 日，最後更新：2026 年 11 月 30 日。</p>
 
 <h2 class="serif">簡短版</h2>
 <p>YouOwn 在你的裝置上運作，你的帳單與消費資料存放在<b>你自己的 Google 試算表</b>。這些資料<b>不會經過、也不會存放在開發者的伺服器</b>，開發者無法看到你的帳單、消費紀錄或試算表內容。YouOwn 沒有廣告、沒有分析追蹤，也不出售資料。</p>
@@ -57,18 +57,19 @@ header{position:relative}
 <p>YouOwn <b>不會</b>存取你的 Gmail、聯絡人、相簿、位置或手機上的其他檔案。</p>
 <h2 class="serif">資料存放在哪裡</h2>
 <ul>
-<li>解析後的帳單、消費、發票、轉帳、帳戶餘額與分類設定，寫入<b>你自己 Google 帳號中的試算表</b>（「YouOwn 帳本」）。</li>
+<li>解析後的帳單、消費、發票、轉帳、帳戶餘額、分類設定與偏好設定（頁籤順序等），寫入<b>你自己 Google 帳號中的試算表</b>（「YouOwn 帳本」）。</li>
 <li>登入用的憑證只保存在你的裝置上。</li>
 <li>為了加快載入，YouOwn 會在你的裝置上暫存一份帳單、消費、帳戶與發票資料的快取，登出時會清除。</li>
-<li><b>PDF 帳單密碼</b>：預設只暫存在記憶體，關閉 App 或頁面就清除。若你開啟「記住 PDF 密碼」，密碼會存在<b>這支手機的 iOS 鑰匙圈（Keychain）</b>，每家銀行一組，取用時需要 Face ID／螢幕密碼驗證，登出時清除。密碼只用於在你的裝置上開啟 PDF，不會傳送給開發者或任何第三方。</li>
+<li><b>PDF 帳單密碼</b>：預設只暫存在記憶體，關閉 App 或頁面就清除。若你開啟「記住 PDF 密碼」，密碼會存在<b>這支手機的 iOS 鑰匙圈（Keychain）</b>，相同的密碼只存一筆（之後開啟任何 PDF，都會依序嘗試已記住的密碼），取用時需要 Face ID／螢幕密碼驗證，登出時清除。密碼只用於在你的裝置上開啟 PDF，不會傳送給開發者或任何第三方。</li>
 <li>你選擇的 PDF 與 CSV 檔案只在裝置上讀取，<b>不會被上傳或另存到 YouOwn 的伺服器</b>（YouOwn 沒有伺服器）。</li>
 <li>YouOwn 沒有自己的資料庫，開發者不保存你的任何財務資料。</li>
 </ul>
 
-<h2 class="serif">Face ID 與「回報問題」</h2>
+<h2 class="serif">Face ID、提醒與「回報問題」</h2>
 <ul>
 <li><b>Face ID 鎖定（選用）</b>：開啟後進入 App 需要驗證。驗證由 iOS 完成，YouOwn 不會取得或保存你的臉部或指紋資料。</li>
-<li><b>回報問題（選用）</b>：當某份帳單讀取失敗時，你可以按「回報問題」。App 會把這份帳單的辨識文字複製到剪貼簿（內容可能含姓名、卡號末四碼與消費明細），並開啟 Gmail 或郵件 App 的新郵件，收件人是 josh@youown.app。<b>只有你自己檢查內容、按下寄出，這些文字才會傳給開發者</b>，開發者僅用來修正帳單讀取，之後不會另作他用，你也可以在寄出前刪除不想提供的部分。</li>
+<li><b>提醒（選用）</b>：開啟後，YouOwn 會在你的手機上排程本機通知，內容只含銀行名稱與到期日，不含金額。通知由手機本身發出，不經過任何伺服器，也不會傳給開發者或任何第三方。</li>
+<li><b>回報問題（選用）</b>：當某份帳單讀取失敗時，你可以按「回報問題」。App 會先自動遮蔽辨識文字中的姓名、卡號、帳號、身分證字號、電話、email 與地址（仍可能有遺漏，請你自己再檢查；消費明細會保留，供開發者修正讀取），再把文字複製到剪貼簿，並開啟新郵件（Gmail 或郵件 App，也可以改用分享選單），收件人是 josh@youown.app。<b>只有你自己檢查內容、按下寄出，這些文字才會傳給開發者</b>，開發者僅用來修正帳單讀取，之後不會另作他用，你也可以在寄出前刪除不想提供的部分。</li>
 </ul>
 
 <h2 class="serif">YouOwn 不會做的事</h2>
@@ -76,7 +77,7 @@ header{position:relative}
 <li>不出售你的資料，也不與任何第三方分享。</li>
 <li>不將 Google 使用者資料用於廣告，包括個人化或再行銷廣告。</li>
 <li>不使用這些資料訓練任何 AI 或機器學習模型。</li>
-<li>不使用任何分析、追蹤或廣告 SDK。</li>
+<li>不使用任何分析、追蹤或廣告 SDK（唯一例外是 Android 封測版內建的 Google ML Kit 文字辨識元件，見「Android 封測版」）。</li>
 <li>不會由人工讀取你的資料。除非你自己主動提供（例如透過「回報問題」寄出帳單文字，或把錯誤訊息貼給開發者）。</li>
 </ul>
 
@@ -112,6 +113,15 @@ header{position:relative}
 <li>YouOwn 沒有自己的會員帳號系統，不需要另外刪除帳號。</li>
 </ul>
 
+<h2 class="serif">Android 封測版</h2>
+<p>Android 版目前處於 Google Play 封閉測試階段（開放報名中），正式上架後同樣適用本政策。它使用與 iOS 版相同的 Google 權限與資料處理方式：資料存在你自己的 Google 試算表、不經過開發者的伺服器、不存取你的 Gmail。和 iOS 版不同的地方如下：</p>
+<ul>
+<li><b>PDF 帳單密碼</b>：預設只暫存在記憶體。若你開啟「記住 PDF 密碼」，密碼會用 Android Keystore 保護的加密金鑰加密後存在這支手機上，相同的密碼只存一筆，取用時需要通過手機的生物辨識或螢幕鎖驗證，登出時清除，不會傳送給開發者或任何第三方。</li>
+<li><b>鎖定</b>：開啟鎖定後，驗證由 Android 系統的生物辨識或螢幕鎖完成，YouOwn 不會取得或保存你的臉部或指紋資料。</li>
+<li><b>提醒</b>：與 iOS 版相同，通知在手機本機排程，只含銀行名稱與到期日，不經過任何伺服器。</li>
+<li><b>掃描檔文字辨識</b>：使用 Google ML Kit 的文字辨識，辨識在手機上完成，圖片與文字不會傳出去。依 Google 的說明（<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android 資料揭露</a>），ML Kit 元件本身會把裝置型號、系統版本、App 套件名稱與版本、辨識耗時與錯誤代碼等診斷與使用資料，連同每次安裝專屬的識別碼，經 HTTPS 傳送給 Google。這些資料不包含你的帳單內容，YouOwn 與開發者也不會收到。</li>
+</ul>
+
 <h2 class="serif">兒童</h2>
 <p>YouOwn 不是為 13 歲以下兒童設計，也不會有意蒐集兒童的資料。</p>
 
@@ -126,7 +136,7 @@ header{position:relative}
 <section id="en" lang="en" style="border-top:0;padding-top:0">
 <a class="langbtn" href="#top" style="position:static;display:inline-block;margin-bottom:8px">中文</a>
 <h1 class="serif" style="margin-top:56px">Privacy Policy</h1>
-<p class="date">Applies to <b>YouOwn Bills for iOS</b>. Effective November 14, 2026. Last updated November 21, 2026.</p>
+<p class="date">Applies to <b>YouOwn Bills for iOS</b> and the <b>Android beta</b> (see "Android beta" below). Effective November 14, 2026. Last updated November 30, 2026.</p>
 
 <h2 class="serif">Summary</h2>
 <p>YouOwn runs on your own device. Your bills and spending records are stored in a spreadsheet in <b>your own Google Drive</b>. This data <b>never passes through or is stored on any server operated by the developer</b>, and the developer cannot see your bills, spending records or spreadsheet. YouOwn has no ads, no analytics or tracking, and never sells data.</p>
@@ -146,18 +156,19 @@ header{position:relative}
 <p>YouOwn does <b>not</b> access your Gmail, contacts, photos, location, or any other file on your phone.</p>
 <h2 class="serif">Where your data is stored</h2>
 <ul>
-<li>Extracted bills, expenses, invoices, transfers, account balances and category settings are written to a spreadsheet in <b>your own Google account</b> (named "YouOwn 帳本").</li>
+<li>Extracted bills, expenses, invoices, transfers, account balances, category settings and preferences (such as tab order) are written to a spreadsheet in <b>your own Google account</b> (named "YouOwn 帳本").</li>
 <li>Sign-in credentials stay on your device.</li>
 <li>To load faster, YouOwn keeps a cache of your bills, expenses, accounts and invoices on your device. It is cleared when you sign out.</li>
-<li><b>PDF bill passwords</b> are kept in memory only by default and are cleared when you close the app or page. If you turn on "Remember PDF passwords", they are stored in <b>this phone's iOS Keychain</b>, one per bank, require Face ID or your passcode to be used, and are cleared when you sign out. Passwords are used only to open PDFs on your device and are never sent to the developer or any third party.</li>
+<li><b>PDF bill passwords</b> are kept in memory only by default and are cleared when you close the app or page. If you turn on "Remember PDF passwords", they are stored in <b>this phone's iOS Keychain</b>, identical passwords are stored only once (any PDF you open is tried against the remembered passwords), require Face ID or your passcode to be used, and are cleared when you sign out. Passwords are used only to open PDFs on your device and are never sent to the developer or any third party.</li>
 <li>The PDF and CSV files you choose are read on your device only. <b>They are not uploaded or stored on any YouOwn server</b> (YouOwn has no server).</li>
 <li>YouOwn has no database of its own. The developer stores none of your financial data.</li>
 </ul>
 
-<h2 class="serif">Face ID and "Report a problem"</h2>
+<h2 class="serif">Face ID, reminders and "Report a problem"</h2>
 <ul>
 <li><b>Face ID lock (optional)</b>: when on, the app asks you to authenticate when it opens. Authentication is performed by iOS; YouOwn never receives or stores your face or fingerprint data.</li>
-<li><b>Report a problem (optional)</b>: if a bill cannot be read, you can tap "Report a problem". The app copies the recognized text of that bill to your clipboard (it may contain your name, the last four digits of your card, and transactions) and opens a new email in Gmail or Mail addressed to josh@youown.app. <b>The text is sent to the developer only if you review it and press send yourself.</b> It is used only to fix bill reading and for nothing else, and you can delete any part you do not want to share before sending.</li>
+<li><b>Reminders (optional)</b>: when on, YouOwn schedules local notifications on your phone. They contain only the bank name and due date, never amounts. They are issued by the phone itself, never pass through any server, and nothing about them is sent to the developer or any third party.</li>
+<li><b>Report a problem (optional)</b>: if a bill cannot be read, you can tap "Report a problem". The app first automatically masks names, card numbers, account numbers, ID numbers, phone numbers, email addresses and street addresses in the recognized text (some may be missed, so please check it yourself; transactions are kept so the reading problem can be fixed), copies the text to your clipboard, and opens a new email (Gmail or Mail, or the share sheet) addressed to josh@youown.app. <b>The text is sent to the developer only if you review it and press send yourself.</b> It is used only to fix bill reading and for nothing else, and you can delete any part you do not want to share before sending.</li>
 </ul>
 
 <h2 class="serif">What YouOwn does not do</h2>
@@ -165,7 +176,7 @@ header{position:relative}
 <li>It does not sell your data or share it with any third party.</li>
 <li>It does not use Google user data for advertising, including personalized or retargeted ads.</li>
 <li>It does not use this data to train any AI or machine learning model.</li>
-<li>It does not use any analytics, tracking or advertising SDK.</li>
+<li>It does not use any analytics, tracking or advertising SDK (the only exception is the Google ML Kit text recognition component bundled in the Android beta; see "Android beta").</li>
 <li>No human reads your data, unless you voluntarily provide it (for example, by sending bill text through "Report a problem", or by pasting an error message to the developer).</li>
 </ul>
 
@@ -199,6 +210,15 @@ header{position:relative}
 <li><b>Delete your data</b>: your records are in your own Google Drive; delete the "YouOwn 帳本" spreadsheet. The developer has no backup.</li>
 <li><b>Delete data on your device</b>: signing out of the app clears the cache, the sign-in state and remembered PDF passwords; removing the app removes all data on the device.</li>
 <li>YouOwn has no account system of its own, so there is no separate account to delete.</li>
+</ul>
+
+<h2 class="serif">Android beta</h2>
+<p>The Android app is currently in closed testing on Google Play (sign-up is open), and this policy continues to apply after its public release. It uses the same Google permissions and data handling as the iOS app: your data is stored in your own Google spreadsheet, never passes through a developer server, and your Gmail is never accessed. It differs from the iOS app as follows:</p>
+<ul>
+<li><b>PDF bill passwords</b>: kept in memory only by default. If you turn on "Remember PDF passwords", they are encrypted with a key protected by the Android Keystore and stored on this phone. Identical passwords are stored only once, using one requires your biometrics or screen lock, they are cleared when you sign out, and they are never sent to the developer or any third party.</li>
+<li><b>Lock</b>: when the lock is on, authentication is performed by Android using your biometrics or screen lock; YouOwn never receives or stores your face or fingerprint data.</li>
+<li><b>Reminders</b>: the same as on iOS. Notifications are scheduled locally on your phone, contain only the bank name and due date, and never pass through any server.</li>
+<li><b>Text recognition for scanned PDFs</b>: uses Google ML Kit text recognition, which runs on your phone; neither the images nor the text leave your device. According to Google (<a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a>), the ML Kit component itself sends diagnostic and usage data to Google over HTTPS: device model, OS version, app package name and version, recognition latency and error codes, together with a per-installation identifier. This data does not include your bill content, and neither YouOwn nor the developer receives it.</li>
 </ul>
 
 <h2 class="serif">Children</h2>

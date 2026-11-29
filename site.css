@@ -1,4 +1,4 @@
-:root{--bg:#fbfaf7;--ink:#1c2b2e;--mute:#5d6b70;--accent:#0b7f70;--line:#e4e1d8;--card:#fff}
+:root{--bg:#eee2d3;--ink:#2d2722;--mute:#6a5d50;--accent:#0b7f70;--accent-text:#07695b;--line:#d8c7b2;--card:#f8f1e7}
 *{box-sizing:border-box;margin:0}
 html{scroll-padding-top:24px}
 body{background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,-apple-system,sans-serif;padding-left:56px}
