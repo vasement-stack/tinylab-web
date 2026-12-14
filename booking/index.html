@@ -33,13 +33,18 @@ h1 em{white-space:nowrap}
 .intro{max-width:36em}
 .steps{grid-template-columns:repeat(3,1fr)}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.shots figure{margin:0}
 .shots img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.shots figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots-hint{display:none;margin-top:20px;font-size:14px;color:var(--mute)}
 .consent{margin-top:16px}
 .consent a,details a{color:var(--accent-text)}
-@media(max-width:700px){.steps{grid-template-columns:1fr}.shots{gap:10px}}
+@media(max-width:700px){.steps{grid-template-columns:1fr}
+.shots-hint{display:block}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-top:10px;padding-bottom:14px;scrollbar-color:var(--line) transparent}
+.shots figure{flex:none;width:min(240px,62vw);scroll-snap-align:start}}
 </style>
-<link rel="stylesheet" href="/nav.css?v=1">
-<script src="/nav.js?v=1" defer></script>
+<link rel="stylesheet" href="/nav.css?v=2">
 </head>
 <body>
 <div class="wrap">
@@ -88,10 +93,11 @@ h1 em{white-space:nowrap}
 <div class="card"><h3 class="serif">2　設定你的店</h3><p>登入後台，連結你的 Google 帳號，設定每個時段的座位數、營業時段和公休日。</p></div>
 <div class="card"><h3 class="serif">3　貼上訂位網址</h3><p>把網址貼在 IG、Google 地圖或官網。客人自己訂位，訂好會收到確認 Email。</p></div>
 </div>
-<div class="shots">
-<img src="/booking/screens/01-booking.jpg" alt="客人在手機上選人數、日期、時段並填寫聯絡資料的訂位頁面" width="720" height="1330" loading="lazy">
-<img src="/booking/screens/02-admin.jpg" alt="餐廳後台的今日訂位，可以標記到店、No-show、改期或取消" width="720" height="1330" loading="lazy">
-<img src="/booking/screens/03-email.jpg" alt="客人訂位成功後收到的確認信，附有查看、更改或取消的連結" width="720" height="1330" loading="lazy">
+<p class="shots-hint">左右滑動看更多。</p>
+<div class="shots" tabindex="0" role="group" aria-label="訂位系統畫面截圖">
+<figure><img src="/booking/screens/01-booking.jpg" alt="客人在手機上選人數、日期、時段並填寫聯絡資料的訂位頁面" width="720" height="1330" loading="lazy"><figcaption>客人訂位</figcaption></figure>
+<figure><img src="/booking/screens/02-admin.jpg" alt="餐廳後台的今日訂位，可以標記到店、No-show、改期或取消" width="720" height="1330" loading="lazy"><figcaption>餐廳後台</figcaption></figure>
+<figure><img src="/booking/screens/03-email.jpg" alt="客人訂位成功後收到的確認信，附有查看、更改或取消的連結" width="720" height="1330" loading="lazy"><figcaption>訂位確認信</figcaption></figure>
 </div>
 </section>
 
