@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YouOwn 訂位系統｜給小店的線上訂位，免費、客人自己訂</title>
-<meta name="description" content="YouOwn 訂位系統是給小店用的線上訂位：一個專屬訂位網址，客人自己訂位，少接幾通電話。目前完全免費。">
+<meta name="description" content="給小店與剛開店的老闆用的線上訂位：一個專屬訂位網址，客人自己訂位，少接幾通電話。目前完全免費。">
 <link rel="canonical" href="https://youown.app/booking/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
@@ -31,6 +31,12 @@ h1 em{white-space:nowrap}
 .story{border-left:3px solid var(--accent);padding-left:22px;margin-top:24px}
 .story p{max-width:36em;margin-bottom:16px}
 .intro{max-width:36em}
+.steps{grid-template-columns:repeat(3,1fr)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.consent{margin-top:16px}
+.consent a,details a{color:var(--accent-text)}
+@media(max-width:700px){.steps{grid-template-columns:1fr}.shots{gap:10px}}
 </style>
 </head>
 <body>
@@ -43,8 +49,9 @@ h1 em{white-space:nowrap}
 <div class="hero">
 <div>
 <h1 class="serif">餐廳訂位，免費、<em>客人自己訂</em></h1>
-<p class="lead">給小店用的線上訂位系統，<wbr>少接幾通電話。</p>
-<div class="cta"><a class="btn" href="mailto:support@youown.app?subject=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D&amp;body=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D%0A%0A%E3%80%90%E9%96%8B%E9%80%9A%E7%94%A8%E3%80%91%0A%E5%BA%97%E5%90%8D%EF%BC%9A%0A%E6%83%B3%E8%A6%81%E7%9A%84%E7%B6%B2%E5%9D%80%E8%8B%B1%E6%96%87%EF%BC%88%E9%96%8B%E9%80%9A%E5%BE%8C%E7%84%A1%E6%B3%95%E6%9B%B4%E6%94%B9%EF%BC%9B%E4%BE%8B%E5%A6%82%20xiaoxiang%20%E2%86%92%20booking.youown.app%2Fr%2Fxiaoxiang%EF%BC%9B%E6%B2%92%E6%83%B3%E6%B3%95%E5%8F%AF%E7%A9%BA%E7%99%BD%EF%BC%8C%E6%88%91%E5%80%91%E5%B9%AB%E4%BD%A0%E5%8F%96%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E7%99%BB%E5%85%A5%20Email%EF%BC%88%E5%BB%BA%E8%AD%B0%20Gmail%EF%BC%8C%E5%8F%AF%E7%9B%B4%E6%8E%A5%E7%94%A8%20Google%20%E7%99%BB%E5%85%A5%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E5%BE%8C%E5%8F%B0%E9%A1%AF%E7%A4%BA%E5%90%8D%E7%A8%B1%EF%BC%88%E4%BE%8B%E5%A6%82%20%E6%9E%97%E5%BA%97%E9%95%B7%EF%BC%89%EF%BC%9A%0A%0A%E2%80%BB%20%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E8%AB%8B%E5%A1%AB%E8%80%81%E9%97%86%E6%88%96%E5%BA%97%E9%95%B7%E6%9C%AC%E4%BA%BA%EF%BC%9A%0A%E3%83%BB%E9%96%8B%E9%80%9A%E5%BE%8C%E7%94%B1%E4%BB%96%E9%80%A3%E7%B5%90%20Google%20%E5%A0%B1%E8%A1%A8%EF%BC%8C%E8%A8%82%E4%BD%8D%E8%B3%87%E6%96%99%E6%9C%83%E5%AD%98%E5%9C%A8%E4%BB%96%E7%9A%84%20Google%20%E9%9B%B2%E7%AB%AF%0A%E3%83%BB%E4%B9%8B%E5%BE%8C%E4%BB%96%E5%8F%AF%E4%BB%A5%E5%86%8D%E6%96%B0%E5%A2%9E%E5%85%B6%E4%BB%96%E7%AE%A1%E7%90%86%E5%93%A1%E6%88%96%E5%BA%97%E5%93%A1%EF%BC%8C%E4%BD%86%E5%A0%B1%E8%A1%A8%E6%AC%8A%E9%99%90%E4%B8%80%E7%9B%B4%E5%9C%A8%E4%BB%96%E6%89%8B%E4%B8%8A%0A%E3%83%BB%E8%A6%81%E6%8F%9B%E4%BA%BA%EF%BC%8C%E5%BF%85%E9%A0%88%E7%94%B1%E4%BB%96%E6%9C%AC%E4%BA%BA%E5%9C%A8%E5%BE%8C%E5%8F%B0%E7%A7%BB%E4%BA%A4%E5%A0%B1%E8%A1%A8%0A%0A%E3%80%90%E7%A2%BA%E8%AA%8D%E7%94%A8%E3%80%91%0A%E5%9C%B0%E5%9D%80%EF%BC%9A%0A%E9%A4%90%E5%BB%B3%E9%9B%BB%E8%A9%B1%EF%BC%9A%0A%E8%81%AF%E7%B5%A1%E4%BA%BA%E5%A7%93%E5%90%8D%E8%88%87%E6%89%8B%E6%A9%9F%EF%BC%9A%0AIG%EF%BC%8FFB%EF%BC%8F%E5%AE%98%E7%B6%B2%EF%BC%88%E6%9C%89%E7%9A%84%E9%83%BD%E5%A1%AB%EF%BC%89%EF%BC%9A%0A%0A%E9%96%8B%E9%80%9A%E5%BE%8C%E5%8F%AF%E5%9C%A8%E5%BE%8C%E5%8F%B0%E8%87%AA%E8%A1%8C%E8%A8%AD%E5%AE%9A%EF%BC%9A%E7%87%9F%E6%A5%AD%E6%99%82%E6%AE%B5%E3%80%81%E6%AF%8F%E6%99%82%E6%AE%B5%E5%BA%A7%E4%BD%8D%E6%95%B8%E3%80%81%E5%85%AC%E4%BC%91%E6%97%A5%E3%80%81%E5%8F%AF%E6%8F%90%E5%89%8D%E5%B9%BE%E5%A4%A9%E8%A8%82%E4%BD%8D%E3%80%81%E7%B5%A6%E5%AE%A2%E4%BA%BA%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%E3%80%82%0A">寫信給我，試用</a><a class="btn ghost" href="https://booking.youown.app/r/test" rel="noopener">看看 demo</a></div>
+<p class="lead">給小店、給剛開店的老闆用的線上訂位系統，<wbr>少接幾通電話。</p>
+<div class="cta"><a class="btn" href="mailto:support@youown.app?subject=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D&amp;body=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D%0A%0A%E3%80%90%E9%96%8B%E9%80%9A%E7%94%A8%E3%80%91%0A%E5%BA%97%E5%90%8D%EF%BC%9A%0A%E6%83%B3%E8%A6%81%E7%9A%84%E7%B6%B2%E5%9D%80%E8%8B%B1%E6%96%87%EF%BC%88%E9%96%8B%E9%80%9A%E5%BE%8C%E7%84%A1%E6%B3%95%E6%9B%B4%E6%94%B9%EF%BC%9B%E4%BE%8B%E5%A6%82%20xiaoxiang%20%E2%86%92%20booking.youown.app%2Fr%2Fxiaoxiang%EF%BC%9B%E6%B2%92%E6%83%B3%E6%B3%95%E5%8F%AF%E7%A9%BA%E7%99%BD%EF%BC%8C%E6%88%91%E5%80%91%E5%B9%AB%E4%BD%A0%E5%8F%96%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E7%99%BB%E5%85%A5%20Email%EF%BC%88%E5%BB%BA%E8%AD%B0%20Gmail%EF%BC%8C%E5%8F%AF%E7%9B%B4%E6%8E%A5%E7%94%A8%20Google%20%E7%99%BB%E5%85%A5%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E5%BE%8C%E5%8F%B0%E9%A1%AF%E7%A4%BA%E5%90%8D%E7%A8%B1%EF%BC%88%E4%BE%8B%E5%A6%82%20%E6%9E%97%E5%BA%97%E9%95%B7%EF%BC%89%EF%BC%9A%0A%0A%E2%80%BB%20%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E8%AB%8B%E5%A1%AB%E8%80%81%E9%97%86%E6%88%96%E5%BA%97%E9%95%B7%E6%9C%AC%E4%BA%BA%EF%BC%9A%0A%E3%83%BB%E9%96%8B%E9%80%9A%E5%BE%8C%E7%94%B1%E4%BB%96%E9%80%A3%E7%B5%90%20Google%20%E5%A0%B1%E8%A1%A8%EF%BC%8C%E8%A8%82%E4%BD%8D%E8%B3%87%E6%96%99%E6%9C%83%E5%AD%98%E5%9C%A8%E4%BB%96%E7%9A%84%20Google%20%E9%9B%B2%E7%AB%AF%0A%E3%83%BB%E4%B9%8B%E5%BE%8C%E4%BB%96%E5%8F%AF%E4%BB%A5%E5%86%8D%E6%96%B0%E5%A2%9E%E5%85%B6%E4%BB%96%E7%AE%A1%E7%90%86%E5%93%A1%E6%88%96%E5%BA%97%E5%93%A1%EF%BC%8C%E4%BD%86%E5%A0%B1%E8%A1%A8%E6%AC%8A%E9%99%90%E4%B8%80%E7%9B%B4%E5%9C%A8%E4%BB%96%E6%89%8B%E4%B8%8A%0A%E3%83%BB%E8%A6%81%E6%8F%9B%E4%BA%BA%EF%BC%8C%E5%BF%85%E9%A0%88%E7%94%B1%E4%BB%96%E6%9C%AC%E4%BA%BA%E5%9C%A8%E5%BE%8C%E5%8F%B0%E7%A7%BB%E4%BA%A4%E5%A0%B1%E8%A1%A8%0A%0A%E3%80%90%E7%A2%BA%E8%AA%8D%E7%94%A8%E3%80%91%0A%E5%9C%B0%E5%9D%80%EF%BC%9A%0A%E9%A4%90%E5%BB%B3%E9%9B%BB%E8%A9%B1%EF%BC%9A%0A%E8%81%AF%E7%B5%A1%E4%BA%BA%E5%A7%93%E5%90%8D%E8%88%87%E6%89%8B%E6%A9%9F%EF%BC%9A%0AIG%EF%BC%8FFB%EF%BC%8F%E5%AE%98%E7%B6%B2%EF%BC%88%E6%9C%89%E7%9A%84%E9%83%BD%E5%A1%AB%EF%BC%89%EF%BC%9A%0A%0A%E9%96%8B%E9%80%9A%E5%BE%8C%E5%8F%AF%E5%9C%A8%E5%BE%8C%E5%8F%B0%E8%87%AA%E8%A1%8C%E8%A8%AD%E5%AE%9A%EF%BC%9A%E7%87%9F%E6%A5%AD%E6%99%82%E6%AE%B5%E3%80%81%E6%AF%8F%E6%99%82%E6%AE%B5%E5%BA%A7%E4%BD%8D%E6%95%B8%E3%80%81%E5%85%AC%E4%BC%91%E6%97%A5%E3%80%81%E5%8F%AF%E6%8F%90%E5%89%8D%E5%B9%BE%E5%A4%A9%E8%A8%82%E4%BD%8D%E3%80%81%E7%B5%A6%E5%AE%A2%E4%BA%BA%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%E3%80%82%0A%0A%E2%80%BB%20%E5%AF%84%E5%87%BA%E6%AD%A4%E4%BF%A1%EF%BC%8C%E5%8D%B3%E8%A1%A8%E7%A4%BA%E6%88%91%E5%B7%B2%E9%96%B1%E8%AE%80%E4%B8%A6%E5%90%8C%E6%84%8F%E3%80%8AYouOwn%20%E8%A8%82%E4%BD%8D%E7%B3%BB%E7%B5%B1%E6%9C%8D%E5%8B%99%E6%A2%9D%E6%AC%BE%E3%80%8B%EF%BC%9Ahttps%3A%2F%2Fyouown.app%2Fbooking%2Fterms%2F%0A">寫信給我，試用</a><a class="btn ghost" href="https://booking.youown.app/r/test" rel="noopener">看看 demo</a></div>
+<p class="note consent">寄出開通申請，即表示同意<a href="/booking/terms/">服務條款</a>。沒有綁約，不想用隨時可以停。</p>
 </div>
 </div>
 
@@ -60,8 +67,26 @@ h1 em{white-space:nowrap}
 </section>
 
 <section aria-labelledby="what">
-<h2 id="what" class="serif">這是什麼</h2>
-<p class="intro" style="margin-bottom:24px">給餐廳用的線上訂位系統。你會有一個專屬訂位網址，貼在 IG、Google 地圖或官網，客人點進來就能訂位。</p>
+<h2 id="what" class="serif">什麼是 YouOwn 訂位系統</h2>
+<p class="intro">給餐廳用的線上訂位系統。你會有一個專屬訂位網址，貼在 IG、Google 地圖或官網，客人點進來就能訂位。</p>
+</section>
+
+<section aria-labelledby="how">
+<h2 id="how" class="serif">怎麼運作</h2>
+<div class="grid steps">
+<div class="card"><h3 class="serif">1　寄信開通</h3><p>寫信到 support@youown.app，填好店名和想要的網址。通常兩個工作天內開通，有時當天就好。</p></div>
+<div class="card"><h3 class="serif">2　設定你的店</h3><p>登入後台，連結你的 Google 帳號，設定每個時段的座位數、營業時段和公休日。</p></div>
+<div class="card"><h3 class="serif">3　貼上訂位網址</h3><p>把網址貼在 IG、Google 地圖或官網。客人自己訂位，訂好會收到確認 Email。</p></div>
+</div>
+<div class="shots">
+<img src="/booking/screens/01-booking.jpg" alt="客人在手機上選人數、日期、時段並填寫聯絡資料的訂位頁面" width="720" height="1330" loading="lazy">
+<img src="/booking/screens/02-admin.jpg" alt="餐廳後台的今日訂位，可以標記到店、No-show、改期或取消" width="720" height="1330" loading="lazy">
+<img src="/booking/screens/03-email.jpg" alt="客人訂位成功後收到的確認信，附有查看、更改或取消的連結" width="720" height="1330" loading="lazy">
+</div>
+</section>
+
+<section aria-labelledby="feat">
+<h2 id="feat" class="serif">小店也能用的訂位功能</h2>
 <div class="grid feat">
 <div class="card"><h3 class="serif">客人資料只給餐廳看</h3><p>客人的姓名、電話、Email 只有餐廳看得到，用餐後過一段時間，系統預設會自動清除。</p></div>
 <div class="card"><h3 class="serif">訂位自動成立</h3><p>客人選好時段就完成，不用你一筆一筆確認。</p></div>
@@ -70,13 +95,31 @@ h1 em{white-space:nowrap}
 </div>
 </section>
 
+<section aria-labelledby="who">
+<h2 id="who" class="serif">適合哪些店</h2>
+<p class="intro"><strong>剛創業的老闆，我特別想支持。</strong>剛開店的時候，人手最緊，每一筆開銷都要算，電話卻一通接一通。這個系統就是為這個時候準備的。</p>
+<p class="intro" style="margin-top:16px">人手少、電話常打斷手上工作的店，一樣適合，例如小餐館、咖啡廳、小酒館。座位不多、也不想為了訂位固定付一筆月費，都可以用。</p>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq" class="serif">常見問題</h2>
+<details><summary>真的不用錢嗎？</summary><p>真的不用。目前完全免費，除非成本真的無法負荷才會考慮收費，短期內不會。如果有一天要收費，會先以 Email 通知，並給你 30 天的免費緩衝期，經你同意才會開始。沒有綁約，不想用隨時可以停。</p></details>
+<details><summary>多小的店可以用？</summary><p>只有幾張桌子也可以。營業時段、每個時段的座位數、公休日、可以提前幾天訂位，都由你自己設定。人數比較多的團客，可以在「給客人的注意事項」請他們來電洽詢。有多家分店也能一起管。</p></details>
+<details><summary>客人需要下載 App 或註冊嗎？</summary><p>不用。客人用手機打開你的訂位網址，選人數、日期和時段，填姓名、電話和 Email 就完成。</p></details>
+<details><summary>客人要改期或取消怎麼辦？</summary><p>訂位成功後客人會收到確認信，信裡有連結，可以查看、更改或取消。可以改到什麼時候、取消到什麼時候，由餐廳自己設定，我建議是用餐前 2 小時。</p></details>
+<details><summary>客人的資料誰看得到？會留多久？</summary><p>只有餐廳看得到。用餐後過一段時間，系統預設會自動清除客人的姓名、電話、Email 等資料。</p></details>
+<details><summary>有簡訊通知嗎？</summary><p>目前只有 Email，沒有簡訊。這是我根據自己過去的經驗和專業做的取捨：簡訊每一則都有成本，現在只做 Email，成本我還負擔得起，才能維持免費。如果之後餐廳需要簡訊功能，可能就要斟酌收費，不過暫時還不會。</p></details>
+<details><summary>怎麼開通？</summary><p>寫信到 <a href="mailto:support@youown.app">support@youown.app</a>，或按上面的「寫信給我，試用」，把信裡的欄位填好寄出。通常兩個工作天內開通，有時當天就好。寄出前請先看過<a href="/booking/terms/">服務條款</a>。</p></details>
+</section>
+
 <section aria-labelledby="try">
 <h2 id="try" class="serif">想試用？</h2>
 <p class="intro">寫信給我，我幫你開通。也可以先看看客人訂位時的畫面。</p>
-<div class="cta"><a class="btn" href="mailto:support@youown.app?subject=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D&amp;body=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D%0A%0A%E3%80%90%E9%96%8B%E9%80%9A%E7%94%A8%E3%80%91%0A%E5%BA%97%E5%90%8D%EF%BC%9A%0A%E6%83%B3%E8%A6%81%E7%9A%84%E7%B6%B2%E5%9D%80%E8%8B%B1%E6%96%87%EF%BC%88%E9%96%8B%E9%80%9A%E5%BE%8C%E7%84%A1%E6%B3%95%E6%9B%B4%E6%94%B9%EF%BC%9B%E4%BE%8B%E5%A6%82%20xiaoxiang%20%E2%86%92%20booking.youown.app%2Fr%2Fxiaoxiang%EF%BC%9B%E6%B2%92%E6%83%B3%E6%B3%95%E5%8F%AF%E7%A9%BA%E7%99%BD%EF%BC%8C%E6%88%91%E5%80%91%E5%B9%AB%E4%BD%A0%E5%8F%96%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E7%99%BB%E5%85%A5%20Email%EF%BC%88%E5%BB%BA%E8%AD%B0%20Gmail%EF%BC%8C%E5%8F%AF%E7%9B%B4%E6%8E%A5%E7%94%A8%20Google%20%E7%99%BB%E5%85%A5%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E5%BE%8C%E5%8F%B0%E9%A1%AF%E7%A4%BA%E5%90%8D%E7%A8%B1%EF%BC%88%E4%BE%8B%E5%A6%82%20%E6%9E%97%E5%BA%97%E9%95%B7%EF%BC%89%EF%BC%9A%0A%0A%E2%80%BB%20%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E8%AB%8B%E5%A1%AB%E8%80%81%E9%97%86%E6%88%96%E5%BA%97%E9%95%B7%E6%9C%AC%E4%BA%BA%EF%BC%9A%0A%E3%83%BB%E9%96%8B%E9%80%9A%E5%BE%8C%E7%94%B1%E4%BB%96%E9%80%A3%E7%B5%90%20Google%20%E5%A0%B1%E8%A1%A8%EF%BC%8C%E8%A8%82%E4%BD%8D%E8%B3%87%E6%96%99%E6%9C%83%E5%AD%98%E5%9C%A8%E4%BB%96%E7%9A%84%20Google%20%E9%9B%B2%E7%AB%AF%0A%E3%83%BB%E4%B9%8B%E5%BE%8C%E4%BB%96%E5%8F%AF%E4%BB%A5%E5%86%8D%E6%96%B0%E5%A2%9E%E5%85%B6%E4%BB%96%E7%AE%A1%E7%90%86%E5%93%A1%E6%88%96%E5%BA%97%E5%93%A1%EF%BC%8C%E4%BD%86%E5%A0%B1%E8%A1%A8%E6%AC%8A%E9%99%90%E4%B8%80%E7%9B%B4%E5%9C%A8%E4%BB%96%E6%89%8B%E4%B8%8A%0A%E3%83%BB%E8%A6%81%E6%8F%9B%E4%BA%BA%EF%BC%8C%E5%BF%85%E9%A0%88%E7%94%B1%E4%BB%96%E6%9C%AC%E4%BA%BA%E5%9C%A8%E5%BE%8C%E5%8F%B0%E7%A7%BB%E4%BA%A4%E5%A0%B1%E8%A1%A8%0A%0A%E3%80%90%E7%A2%BA%E8%AA%8D%E7%94%A8%E3%80%91%0A%E5%9C%B0%E5%9D%80%EF%BC%9A%0A%E9%A4%90%E5%BB%B3%E9%9B%BB%E8%A9%B1%EF%BC%9A%0A%E8%81%AF%E7%B5%A1%E4%BA%BA%E5%A7%93%E5%90%8D%E8%88%87%E6%89%8B%E6%A9%9F%EF%BC%9A%0AIG%EF%BC%8FFB%EF%BC%8F%E5%AE%98%E7%B6%B2%EF%BC%88%E6%9C%89%E7%9A%84%E9%83%BD%E5%A1%AB%EF%BC%89%EF%BC%9A%0A%0A%E9%96%8B%E9%80%9A%E5%BE%8C%E5%8F%AF%E5%9C%A8%E5%BE%8C%E5%8F%B0%E8%87%AA%E8%A1%8C%E8%A8%AD%E5%AE%9A%EF%BC%9A%E7%87%9F%E6%A5%AD%E6%99%82%E6%AE%B5%E3%80%81%E6%AF%8F%E6%99%82%E6%AE%B5%E5%BA%A7%E4%BD%8D%E6%95%B8%E3%80%81%E5%85%AC%E4%BC%91%E6%97%A5%E3%80%81%E5%8F%AF%E6%8F%90%E5%89%8D%E5%B9%BE%E5%A4%A9%E8%A8%82%E4%BD%8D%E3%80%81%E7%B5%A6%E5%AE%A2%E4%BA%BA%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%E3%80%82%0A">support@youown.app</a><a class="btn ghost" href="https://booking.youown.app/r/test" rel="noopener">看看 demo</a></div>
+<div class="cta"><a class="btn" href="mailto:support@youown.app?subject=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D&amp;body=%E6%88%91%E6%83%B3%E9%96%8B%E9%80%9A%20YouOwn%20%E8%A8%82%E4%BD%8D%0A%0A%E3%80%90%E9%96%8B%E9%80%9A%E7%94%A8%E3%80%91%0A%E5%BA%97%E5%90%8D%EF%BC%9A%0A%E6%83%B3%E8%A6%81%E7%9A%84%E7%B6%B2%E5%9D%80%E8%8B%B1%E6%96%87%EF%BC%88%E9%96%8B%E9%80%9A%E5%BE%8C%E7%84%A1%E6%B3%95%E6%9B%B4%E6%94%B9%EF%BC%9B%E4%BE%8B%E5%A6%82%20xiaoxiang%20%E2%86%92%20booking.youown.app%2Fr%2Fxiaoxiang%EF%BC%9B%E6%B2%92%E6%83%B3%E6%B3%95%E5%8F%AF%E7%A9%BA%E7%99%BD%EF%BC%8C%E6%88%91%E5%80%91%E5%B9%AB%E4%BD%A0%E5%8F%96%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E7%99%BB%E5%85%A5%20Email%EF%BC%88%E5%BB%BA%E8%AD%B0%20Gmail%EF%BC%8C%E5%8F%AF%E7%9B%B4%E6%8E%A5%E7%94%A8%20Google%20%E7%99%BB%E5%85%A5%EF%BC%89%EF%BC%9A%0A%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E5%BE%8C%E5%8F%B0%E9%A1%AF%E7%A4%BA%E5%90%8D%E7%A8%B1%EF%BC%88%E4%BE%8B%E5%A6%82%20%E6%9E%97%E5%BA%97%E9%95%B7%EF%BC%89%EF%BC%9A%0A%0A%E2%80%BB%20%E7%B8%BD%E7%AE%A1%E7%90%86%E5%93%A1%E8%AB%8B%E5%A1%AB%E8%80%81%E9%97%86%E6%88%96%E5%BA%97%E9%95%B7%E6%9C%AC%E4%BA%BA%EF%BC%9A%0A%E3%83%BB%E9%96%8B%E9%80%9A%E5%BE%8C%E7%94%B1%E4%BB%96%E9%80%A3%E7%B5%90%20Google%20%E5%A0%B1%E8%A1%A8%EF%BC%8C%E8%A8%82%E4%BD%8D%E8%B3%87%E6%96%99%E6%9C%83%E5%AD%98%E5%9C%A8%E4%BB%96%E7%9A%84%20Google%20%E9%9B%B2%E7%AB%AF%0A%E3%83%BB%E4%B9%8B%E5%BE%8C%E4%BB%96%E5%8F%AF%E4%BB%A5%E5%86%8D%E6%96%B0%E5%A2%9E%E5%85%B6%E4%BB%96%E7%AE%A1%E7%90%86%E5%93%A1%E6%88%96%E5%BA%97%E5%93%A1%EF%BC%8C%E4%BD%86%E5%A0%B1%E8%A1%A8%E6%AC%8A%E9%99%90%E4%B8%80%E7%9B%B4%E5%9C%A8%E4%BB%96%E6%89%8B%E4%B8%8A%0A%E3%83%BB%E8%A6%81%E6%8F%9B%E4%BA%BA%EF%BC%8C%E5%BF%85%E9%A0%88%E7%94%B1%E4%BB%96%E6%9C%AC%E4%BA%BA%E5%9C%A8%E5%BE%8C%E5%8F%B0%E7%A7%BB%E4%BA%A4%E5%A0%B1%E8%A1%A8%0A%0A%E3%80%90%E7%A2%BA%E8%AA%8D%E7%94%A8%E3%80%91%0A%E5%9C%B0%E5%9D%80%EF%BC%9A%0A%E9%A4%90%E5%BB%B3%E9%9B%BB%E8%A9%B1%EF%BC%9A%0A%E8%81%AF%E7%B5%A1%E4%BA%BA%E5%A7%93%E5%90%8D%E8%88%87%E6%89%8B%E6%A9%9F%EF%BC%9A%0AIG%EF%BC%8FFB%EF%BC%8F%E5%AE%98%E7%B6%B2%EF%BC%88%E6%9C%89%E7%9A%84%E9%83%BD%E5%A1%AB%EF%BC%89%EF%BC%9A%0A%0A%E9%96%8B%E9%80%9A%E5%BE%8C%E5%8F%AF%E5%9C%A8%E5%BE%8C%E5%8F%B0%E8%87%AA%E8%A1%8C%E8%A8%AD%E5%AE%9A%EF%BC%9A%E7%87%9F%E6%A5%AD%E6%99%82%E6%AE%B5%E3%80%81%E6%AF%8F%E6%99%82%E6%AE%B5%E5%BA%A7%E4%BD%8D%E6%95%B8%E3%80%81%E5%85%AC%E4%BC%91%E6%97%A5%E3%80%81%E5%8F%AF%E6%8F%90%E5%89%8D%E5%B9%BE%E5%A4%A9%E8%A8%82%E4%BD%8D%E3%80%81%E7%B5%A6%E5%AE%A2%E4%BA%BA%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%E3%80%82%0A%0A%E2%80%BB%20%E5%AF%84%E5%87%BA%E6%AD%A4%E4%BF%A1%EF%BC%8C%E5%8D%B3%E8%A1%A8%E7%A4%BA%E6%88%91%E5%B7%B2%E9%96%B1%E8%AE%80%E4%B8%A6%E5%90%8C%E6%84%8F%E3%80%8AYouOwn%20%E8%A8%82%E4%BD%8D%E7%B3%BB%E7%B5%B1%E6%9C%8D%E5%8B%99%E6%A2%9D%E6%AC%BE%E3%80%8B%EF%BC%9Ahttps%3A%2F%2Fyouown.app%2Fbooking%2Fterms%2F%0A">support@youown.app</a><a class="btn ghost" href="https://booking.youown.app/r/test" rel="noopener">看看 demo</a></div>
+<p class="note consent">寄出開通申請，即表示同意<a href="/booking/terms/">服務條款</a>。沒有綁約，不想用隨時可以停。</p>
 </section>
 </main>
-<footer><a href="/">← 回到 YouOwn</a>　·　J.K</footer>
+<footer><a href="/">← 回到 YouOwn</a>　·　<a href="/booking/terms/">服務條款</a>　·　J.K</footer>
 </div>
 </body>
 </html>
