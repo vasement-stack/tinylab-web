@@ -32,3 +32,4 @@ details p{color:var(--mute);margin-top:8px}
 footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);font-size:14px}
 @media(max-width:700px){body{padding-left:36px}body::before{width:20px}.hero{grid-template-columns:1fr;padding:48px 0}}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}}
+:root{--on-accent:#15120e}

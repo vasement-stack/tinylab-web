@@ -1,0 +1,10 @@
+/* 全站產品導覽列：圓角膠囊。顏色跟著各頁的 CSS 變數走。 */
+header{padding-bottom:12px}
+.tabs{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:6px 0 10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;white-space:nowrap;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:14px;line-height:1.7;color:var(--mute);transition:border-color .2s}
+.tab:hover{border-color:var(--accent)}
+.tab.main{font-weight:700;font-size:15px;color:var(--ink);background:var(--card);border-color:color-mix(in srgb,var(--ink) 22%,var(--bg))}
+.tab[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#fff)}
+.tabs .sp{flex:none;width:10px}
+@media(prefers-reduced-motion:reduce){.tab{transition:none}}
