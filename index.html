@@ -63,6 +63,7 @@ dd{text-align:right}
 .card:hover{border-color:var(--accent)}
 .card h3{font-size:19px;margin-bottom:8px}
 .card p{color:var(--mute);font-size:15px}
+.card p.src{font-size:13px;margin-top:10px}
 .card h3 .status{font-size:12px;margin-left:6px;padding:0 6px;line-height:1.7;white-space:nowrap}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:10px 24px;border:1px solid var(--accent);transition:background .2s}
@@ -76,7 +77,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 @media(prefers-reduced-motion:reduce){.card,.btn{transition:none}}
 .hero h1 em{white-space:nowrap}
 </style>
-<link rel="stylesheet" href="/nav.css?v=2">
+<link rel="stylesheet" href="/nav.css?v=3">
 </head>
 <body>
 <div class="wrap">
@@ -87,6 +88,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 <nav class="tabs" aria-label="YouOwn 產品">
 <a class="tab main" href="/booking/">訂位系統</a>
 <a class="tab main" href="/bills/">帳單管家</a>
+<a class="tab" href="/ama/">阿嬤聽有無</a>
 <span class="sp" aria-hidden="true"></span>
 <a class="tab" href="/hairline-tracker/">髮線追蹤</a>
 <a class="tab" href="/joinfun/">揪好算</a>
@@ -141,6 +143,11 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 <section aria-labelledby="more">
 <h2 id="more" class="serif">更多產品</h2>
 <div class="grid">
+<a class="card" href="/ama/">
+<h3 class="serif">阿嬤聽有無？<span class="status">即將上架</span></h3>
+<p>台語口說挑戰。看華語題目，用台語講出來，手機裡的阿嬤聽得懂就算過關。</p>
+<p class="src">題庫來自教育部《臺灣台語常用詞辭典》（CC BY-ND 3.0 TW）。</p>
+</a>
 <a class="card" href="/hairline-tracker/">
 <h3 class="serif">髮線追蹤<span class="status">iPhone App</span></h3>
 <p>用照片記錄髮線的變化，照片留在你自己的手機裡。</p>

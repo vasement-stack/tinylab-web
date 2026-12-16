@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿嬤聽有無？｜台語口說挑戰，講台語予阿嬤聽</title>
+<meta name="description" content="阿嬤聽有無？是 iPhone 上的台語口說挑戰：看華語題目，用台語講出來，手機當場辨識，阿嬤聽得懂就算過關。免費、免登入。">
+<link rel="canonical" href="https://youown.app/ama/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="YouOwn">
+<meta property="og:title" content="阿嬤聽有無？｜台語口說挑戰，講台語予阿嬤聽">
+<meta property="og:description" content="看華語題目，用台語講出來，手機裡的阿嬤聽得懂就算過關。免費、免登入。">
+<meta property="og:url" content="https://youown.app/ama/">
+<meta property="og:image" content="https://youown.app/ama/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="阿嬤聽有無？台語口說挑戰，畫面中生氣的阿嬤">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eee2d3">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"MobileApplication","name":"阿嬤聽有無？","alternateName":"台語口說挑戰","url":"https://youown.app/ama/","applicationCategory":"EducationalApplication","operatingSystem":"iOS","inLanguage":"zh-Hant","description":"看華語題目，用台語講出來，手機裡的阿嬤聽得懂就算過關。","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"要錢嗎？","acceptedAnswer":{"@type":"Answer","text":"免費。"}},
+{"@type":"Question","name":"要註冊或登入嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。不需要帳號，打開就能玩。"}},
+{"@type":"Question","name":"我講的話會被上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。語音辨識在手機上完成。只有你按「傳予阿嬤」分享的錄音才會傳到伺服器，7 天後自動刪除。"}},
+{"@type":"Question","name":"題目從哪裡來？","acceptedAnswer":{"@type":"Answer","text":"題目與標準發音來自教育部《臺灣台語常用詞辭典》。"}},
+{"@type":"Question","name":"什麼時候可以下載？","acceptedAnswer":{"@type":"Answer","text":"已送 App Store 審核，通過後會在台灣 App Store 免費上架。"}}
+]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+.hero{grid-template-columns:1fr}
+h1 em{white-space:nowrap}
+.lead{text-wrap:balance}
+.intro{max-width:36em}
+.btn.soon{background:none;color:var(--mute);border:1px dashed var(--mute);cursor:default}
+.btn.soon:hover{background:none;border-color:var(--mute)}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.voice{font:inherit;color:inherit;text-align:left;background:var(--card);border:1px solid var(--line);padding:18px 20px;cursor:pointer;display:block;width:100%;transition:border-color .2s}
+.voice:hover{border-color:var(--accent)}
+.voice[aria-pressed="true"]{border-color:var(--accent);background:#fff}
+.voice .vt{display:block;font-size:14px;color:var(--mute)}
+.voice .vl{display:block;font:600 22px/1.5 "Noto Serif TC","Fraunces",serif;margin:4px 0 2px}
+.voice .vr{display:block;font-size:14px;color:var(--mute)}
+.voice .vi{display:inline-block;margin-top:10px;font-size:14px;color:var(--accent-text);font-weight:500}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-top:16px;padding-bottom:14px;scrollbar-color:var(--line) transparent}
+.shots figure{flex:none;width:min(240px,62vw);scroll-snap-align:start;margin:0}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.shots figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.shots-hint{font-size:14px;color:var(--mute)}
+.feat{grid-template-columns:repeat(3,1fr)}
+.privacy-list{list-style:none;padding:0;max-width:36em}
+.privacy-list li{padding:10px 0;border-top:1px solid var(--line);color:var(--mute)}
+.privacy-list li:last-child{border-bottom:1px solid var(--line)}
+.privacy-list b{color:var(--ink);font-weight:500}
+details a,.privacy-more a,.source a{color:var(--accent-text)}
+.privacy-more{margin-top:16px;font-size:15px}
+.source{font-size:15px;color:var(--mute);max-width:36em}
+@media(max-width:700px){.voices{grid-template-columns:1fr}.feat{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.voice{transition:none}}
+</style>
+<link rel="stylesheet" href="/nav.css?v=3">
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="mark" href="/">YouOwn</a>
+<span class="by">by J.K</span>
+</header>
+<nav class="tabs" aria-label="YouOwn 產品">
+<a class="tab main" href="/booking/">訂位系統</a>
+<a class="tab main" href="/bills/">帳單管家</a>
+<a class="tab" href="/ama/" aria-current="page">阿嬤聽有無</a>
+<span class="sp" aria-hidden="true"></span>
+<a class="tab" href="/hairline-tracker/">髮線追蹤</a>
+<a class="tab" href="/joinfun/">揪好算</a>
+<a class="tab" href="/t-minus/">T-Minus</a>
+</nav>
+<main>
+<div class="hero">
+<div>
+<h1 class="serif">阿嬤聽有無？<em>台語口說挑戰</em></h1>
+<p class="lead">看華語題目，用台語講出來，手機裡的阿嬤聽得懂就算過關。iPhone App，免費、免登入。</p>
+<div class="cta"><span class="btn soon" aria-disabled="true">App Store・即將上架</span><a class="btn ghost" href="https://ama.youown.app" rel="noopener">隱私權與支援</a></div>
+</div>
+</div>
+
+<section aria-labelledby="voice">
+<h2 id="voice" class="serif">聽聽阿嬤怎麼講</h2>
+<div class="voices" role="group" aria-label="聽阿嬤講話">
+<button type="button" class="voice" data-src="/ama/audio/angry.mp3" aria-pressed="false"><span class="vt">阿嬤受氣</span><span class="vl">講甲霧嗄嗄！</span><span class="vr">kóng kah bū-sà-sà</span><span class="vi">▶ 聽</span></button>
+<button type="button" class="voice" data-src="/ama/audio/happy.mp3" aria-pressed="false"><span class="vt">阿嬤歡喜</span><span class="vl">阿嬤足歡喜！</span><span class="vr">a-má tsiok huann-hí</span><span class="vi">▶ 聽</span></button>
+<button type="button" class="voice" data-src="/ama/audio/praise.mp3" aria-pressed="false"><span class="vt">阿嬤呵咾</span><span class="vl">你哪會遮 gâu！</span><span class="vr">lí ná ē tsiah gâu</span><span class="vi">▶ 聽</span></button>
+</div>
+</section>
+
+<section aria-labelledby="play">
+<h2 id="play" class="serif">玩起來是這樣</h2>
+<p class="intro">按住按鈕，用台語講出題目。手機當場辨識，講著了阿嬤歡喜，連對越濟她越開心，講毋著她就會受氣。</p>
+<div class="shots" tabindex="0" role="group" aria-label="阿嬤聽有無的 App 畫面">
+<figure><img src="/ama/screens/01-home.jpg" alt="首頁：看華語，講台語予阿嬤聽，有每日挑戰、隨機挑戰、講整句和主題挑戰" width="600" height="1305" loading="lazy"><figcaption>首頁</figcaption></figure>
+<figure><img src="/ama/screens/02-speak.jpg" alt="按住講，手機當場辨識" width="600" height="1305" loading="lazy"><figcaption>按住講，手機當場辨識</figcaption></figure>
+<figure><img src="/ama/screens/03-happy.jpg" alt="講著矣，阿嬤足歡喜" width="600" height="1305" loading="lazy"><figcaption>講著矣，阿嬤足歡喜</figcaption></figure>
+<figure><img src="/ama/screens/04-streak.jpg" alt="連對越濟，阿嬤越歡喜" width="600" height="1305" loading="lazy"><figcaption>連對越濟，阿嬤越歡喜</figcaption></figure>
+<figure><img src="/ama/screens/05-angry.jpg" alt="講毋著，阿嬤會受氣" width="600" height="1305" loading="lazy"><figcaption>講毋著，阿嬤會受氣</figcaption></figure>
+<figure><img src="/ama/screens/06-send.jpg" alt="錄音傳予阿嬤，請伊評分" width="600" height="1305" loading="lazy"><figcaption>錄音傳予阿嬤，請伊評分</figcaption></figure>
+<figure><img src="/ama/screens/07-record.jpg" alt="錄惡兜阿嬤的聲，換伊來講" width="600" height="1305" loading="lazy"><figcaption>錄惡兜阿嬤的聲，換伊來講</figcaption></figure>
+</div>
+<p class="shots-hint">左右滑動看更多。</p>
+</section>
+
+<section aria-labelledby="feat">
+<h2 id="feat" class="serif">主要特色</h2>
+<div class="grid feat">
+<div class="card"><h3 class="serif">按住講，當場辨識</h3><p>按住按鈕講台語，辨識全部在手機上完成，免登入。</p></div>
+<div class="card"><h3 class="serif">題目來自教育部辭典</h3><p>題庫來自教育部《臺灣台語常用詞辭典》，可以聽標準發音。</p></div>
+<div class="card"><h3 class="serif">一關接一關</h3><p>連對挑戰、講整句、每日挑戰，講過的詞會收進收集冊，講錯的進錯題本。</p></div>
+<div class="card"><h3 class="serif">Game Center 排行榜</h3><p>用 Game Center 排行榜，跟其他玩家比成績。</p></div>
+<div class="card"><h3 class="serif">傳予阿嬤</h3><p>把自己講的台語錄音，用 LINE 傳給家人。對方在網頁上聽完，幫你打分數。</p></div>
+<div class="card"><h3 class="serif">換成你自己的阿嬤</h3><p>可以錄自己阿嬤的聲音，換掉遊戲裡的阿嬤台詞。</p></div>
+</div>
+</section>
+
+<section aria-labelledby="who">
+<h2 id="who" class="serif">適合誰</h2>
+<p class="intro">想把台語練回來的人，想跟阿公阿嬤多聊幾句的人，還有想讓孩子聽聽母語的家人。</p>
+</section>
+
+<section aria-labelledby="data">
+<h2 id="data" class="serif">你的聲音去哪裡</h2>
+<ul class="privacy-list">
+<li><b>免登入。</b>不需要帳號，預設不會上傳任何東西。</li>
+<li><b>辨識在手機上完成。</b>你講的話辨識完就丟掉。</li>
+<li><b>只有你分享的才會上傳。</b>按「傳予阿嬤」分享的錄音會傳到伺服器，7 天後自動刪除，評分結果最長保留 180 天。</li>
+<li><b>沒有廣告、沒有追蹤。</b>也沒有第三方分析。</li>
+</ul>
+<p class="privacy-more">完整內容請看<a href="https://ama.youown.app/#privacy" rel="noopener">隱私權政策</a>。</p>
+</section>
+
+<section aria-labelledby="faq">
+<h2 id="faq" class="serif">常見問題</h2>
+<details><summary>要錢嗎？</summary><p>免費。</p></details>
+<details><summary>要註冊或登入嗎？</summary><p>不用。不需要帳號，打開就能玩。</p></details>
+<details><summary>我講的話會被上傳嗎？</summary><p>不會。語音辨識在手機上完成。只有你按「傳予阿嬤」分享的錄音才會傳到伺服器，7 天後自動刪除。</p></details>
+<details><summary>題目從哪裡來？</summary><p>題目與標準發音來自教育部《臺灣台語常用詞辭典》。</p></details>
+<details><summary>什麼時候可以下載？</summary><p>已送 App Store 審核，通過後會在台灣 App Store 免費上架。上架後這裡會放下載連結。有問題可以到<a href="https://ama.youown.app/#support" rel="noopener">聯絡與支援</a>。</p></details>
+</section>
+
+<section aria-labelledby="src">
+<h2 id="src" class="serif">資料來源</h2>
+<p class="source">題庫與標準發音來自教育部《臺灣台語常用詞辭典》（CC BY-ND 3.0 TW），內容未經修改。完整的資料來源與授權說明在<a href="https://ama.youown.app" rel="noopener">App 介紹頁</a>。</p>
+</section>
+</main>
+<footer><a href="/">← 回到 YouOwn</a>　·　<a href="https://ama.youown.app" rel="noopener">隱私權與支援</a>　·　J.K</footer>
+</div>
+<script>
+(function(){
+var cur=null,cache={};
+function label(b,on){b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('.vi').textContent=on?'■ 停':'▶ 聽';}
+function stop(){if(!cur)return;try{cur.a.pause();cur.a.currentTime=0}catch(e){}label(cur.b,false);cur=null;}
+document.querySelectorAll('.voice').forEach(function(b){
+b.addEventListener('click',function(){
+if(cur&&cur.b===b){stop();return;}
+stop();
+var s=b.getAttribute('data-src');
+var a=cache[s]||(cache[s]=new Audio(s));
+a.onended=function(){if(cur&&cur.a===a)stop();};
+cur={a:a,b:b};label(b,true);
+var p=a.play();
+if(p&&p.catch)p.catch(function(){if(cur&&cur.b===b){label(b,false);cur=null;b.querySelector('.vi').textContent='播放失敗，再按一次';}});
+});
+});
+})();
+</script>
+</body>
+</html>
