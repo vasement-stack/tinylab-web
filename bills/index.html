@@ -76,6 +76,8 @@ ul.plain b{color:var(--ink);font-weight:500}
 footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);font-size:14px}
 @media(max-width:700px){body{padding-left:36px}body::before{width:20px}.two{grid-template-columns:1fr;gap:24px}.hero{padding:32px 0 48px}}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}.strip{scroll-behavior:auto}}
+.mt20{margin-top:20px}
+.two dl.flush{margin-top:0}
 </style>
 <link rel="stylesheet" href="/nav.css?v=3">
 <link rel="stylesheet" href="/ig-fab.css?v=1">
@@ -129,35 +131,35 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 <h2 id="shots" class="serif">畫面</h2>
 <p class="sub">左右滑動看更多。畫面中的帳單與消費皆為示範資料。</p>
 <div class="strip" tabindex="0" role="group" aria-label="App 畫面截圖">
-<img src="/bills/screens/01-import.jpg" width="720" height="1565" alt="匯入信用卡電子帳單 PDF，在手機上直接讀取">
-<img src="/bills/screens/02-share.jpg" width="720" height="1565" alt="從郵件或檔案 App 的分享選單，直接把帳單交給 YouOwn">
-<img src="/bills/screens/03-bills.jpg" width="720" height="1565" alt="帳單頁：應繳金額與繳款截止日">
-<img src="/bills/screens/04-spending.jpg" width="720" height="1565" alt="消費明細：可搜尋、可分類" loading="lazy">
-<img src="/bills/screens/05-overview.jpg" width="720" height="1565" alt="總覽：每月收支一目了然" loading="lazy">
-<img src="/bills/screens/06-invoices.jpg" width="720" height="1565" alt="發票頁：匯入電子發票 CSV，自動配對信用卡消費" loading="lazy">
-<img src="/bills/screens/07-security.jpg" width="720" height="1565" alt="設定頁：Face ID 鎖定，資料存在你自己的雲端硬碟" loading="lazy">
-<img src="/bills/screens/08-personalize.jpg" width="720" height="1565" alt="自訂顯示的頁籤與分類 emoji" loading="lazy">
-<img src="/bills/screens/09-rules.jpg" width="720" height="1565" alt="新增分類規則：用關鍵字自動分類發票" loading="lazy">
+<img src="/bills/screens/01-import.webp" width="720" height="1565" alt="匯入信用卡電子帳單 PDF，在手機上直接讀取">
+<img src="/bills/screens/02-share.webp" width="720" height="1565" alt="從郵件或檔案 App 的分享選單，直接把帳單交給 YouOwn">
+<img src="/bills/screens/03-bills.webp" width="720" height="1565" alt="帳單頁：應繳金額與繳款截止日">
+<img src="/bills/screens/04-spending.webp" width="720" height="1565" alt="消費明細：可搜尋、可分類" loading="lazy">
+<img src="/bills/screens/05-overview.webp" width="720" height="1565" alt="總覽：每月收支一目了然" loading="lazy">
+<img src="/bills/screens/06-invoices.webp" width="720" height="1565" alt="發票頁：匯入電子發票 CSV，自動配對信用卡消費" loading="lazy">
+<img src="/bills/screens/07-security.webp" width="720" height="1565" alt="設定頁：Face ID 鎖定，資料存在你自己的雲端硬碟" loading="lazy">
+<img src="/bills/screens/08-personalize.webp" width="720" height="1565" alt="自訂顯示的頁籤與分類 emoji" loading="lazy">
+<img src="/bills/screens/09-rules.webp" width="720" height="1565" alt="新增分類規則：用關鍵字自動分類發票" loading="lazy">
 </div>
 </section>
 
 <section aria-labelledby="privacy">
 <h2 id="privacy" class="serif">你的資料怎麼處理</h2>
-<div class="two" style="margin-top:20px">
+<div class="two mt20">
 <ul class="plain">
 <li><b>在手機上讀取。</b>PDF 與 CSV 只在你的手機上解析，不會上傳。掃描檔的文字辨識也用 iOS 內建功能，在手機上完成。</li>
 <li><b>沒有伺服器。</b>開發者沒有資料庫，看不到也不保存你的帳單、消費或試算表內容。</li>
 <li><b>只要必要的權限。</b>只申請 Google 雲端硬碟的「應用程式自己建立的檔案」與帳號 email，看不到你雲端硬碟裡的其他檔案，<b>也不會讀取你的 Gmail</b>。</li>
 <li><b>沒有廣告、沒有追蹤。</b>不賣資料，不用分析或廣告 SDK，也不拿資料訓練 AI。</li>
 </ul>
-<dl style="margin-top:0">
+<dl class="flush">
 <div><dt>資料存放</dt><dd>你自己的 Google 雲端硬碟</dd></div>
 <div><dt>Google 權限</dt><dd>drive.file、帳號 email</dd></div>
 <div><dt>解鎖</dt><dd>Face ID（選用）</dd></div>
 <div><dt>撤銷方式</dt><dd>Google 帳號 → 第三方應用程式</dd></div>
 </dl>
 </div>
-<p class="sub" style="margin-top:20px">完整說明請看 <a class="link" href="/bills/privacy/">隱私權政策</a>。</p>
+<p class="sub mt20">完整說明請看 <a class="link" href="/bills/privacy/">隱私權政策</a>。</p>
 </section>
 
 <section aria-labelledby="banks">
