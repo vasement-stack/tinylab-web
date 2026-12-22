@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>揪好算｜LINE 群組分帳，出遊聚餐一次算清楚</title>
-<meta name="description" content="揪好算是 LINE 群組的分帳小工具。在群組開活動、記錄誰先付，自動算出誰該付誰多少，並用 LINE 提醒結算。">
+<meta name="description" content="揪好算是 LINE 群組的分帳小工具。出遊、聚餐、共同購物，在群組開活動、記錄誰先付，自動算出誰該付誰多少，並用 LINE 提醒結算。免下載、免費使用。">
 <link rel="canonical" href="https://youown.app/joinfun/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
@@ -12,18 +12,16 @@
 <meta property="og:title" content="揪好算｜LINE 群組分帳，出遊聚餐一次算清楚">
 <meta property="og:description" content="在 LINE 群組開活動、記帳、結算，還會用 LINE 提醒大家付款。">
 <meta property="og:url" content="https://youown.app/joinfun/">
+<meta property="og:image" content="https://youown.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#141a20">
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon-48.png?v=3" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"揪好算","applicationCategory":"FinanceApplication","operatingSystem":"Web, LINE","inLanguage":"zh-Hant","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"需要下載 App 嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。揪好算是網頁，從 LINE 群組的連結直接開啟。"}},
-{"@type":"Question","name":"一定要用 LINE 嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。揪好算用 LINE 登入，也用 LINE 發送結算提醒，所以需要有 LINE 帳號。"}},
-{"@type":"Question","name":"帳目資料存在哪裡？","acceptedAnswer":{"@type":"Answer","text":"存在雲端資料庫，因為群組分帳需要讓所有成員看到同一份帳目，存取以活動成員為單位控管。"}}
-]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"揪好算","applicationCategory":"FinanceApplication","operatingSystem":"Web, LINE","inLanguage":"zh-Hant","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"揪好算是什麼？","acceptedAnswer":{"@type":"Answer","text":"揪好算是 LINE 群組的分帳小工具。出遊、聚餐、共同購物，在群組裡開個活動，大家各自記帳，結算時自動算出誰該付誰多少。"}},{"@type":"Question","name":"需要下載 App 嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。揪好算是網頁，從 LINE 群組的連結直接開啟。"}},{"@type":"Question","name":"一定要用 LINE 嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。揪好算用 LINE 登入，也用 LINE 發送結算提醒，所以需要有 LINE 帳號。"}},{"@type":"Question","name":"需要付費嗎？","acceptedAnswer":{"@type":"Answer","text":"不用，免費使用。"}},{"@type":"Question","name":"怎麼邀請朋友加入活動？","acceptedAnswer":{"@type":"Answer","text":"用邀請連結把朋友帶進同一個活動，不用每個人各記各的。"}},{"@type":"Question","name":"結算後怎麼提醒大家付款？","acceptedAnswer":{"@type":"Answer","text":"結算後用 LINE 提醒還沒付款的人，不用自己開口催。"}},{"@type":"Question","name":"帳目資料存在哪裡？","acceptedAnswer":{"@type":"Answer","text":"存在雲端資料庫，因為群組分帳需要讓所有成員看到同一份帳目，存取以活動成員為單位控管。"}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,6 +34,9 @@
 .ex span{color:var(--mute)}
 .ex em{font-style:normal;color:var(--accent)}
 .ex small{display:block;margin-top:10px;color:var(--mute);font-size:13px}
+.faq h3{font-size:17px;font-weight:500;line-height:1.5;margin-top:24px}
+.faq p{color:var(--mute);margin-top:6px}
+.fs16{font-size:16px}.w36{max-width:36em}
 </style>
 <link rel="stylesheet" href="/nav.css?v=3">
 <link rel="stylesheet" href="/ig-fab.css?v=1">
@@ -84,14 +85,27 @@
 
 <section aria-labelledby="data">
 <h2 id="data" class="serif">資料放在哪裡</h2>
-<p class="note" style="font-size:16px;max-width:36em">群組分帳需要讓每個成員看到同一份帳目，所以揪好算的資料存在雲端資料庫，存取以活動成員為單位控管。登入使用 LINE，不需要另外註冊帳號。</p>
+<p class="note fs16 w36">群組分帳需要讓每個成員看到同一份帳目，所以揪好算的資料存在雲端資料庫，存取以活動成員為單位控管。登入使用 LINE，不需要另外註冊帳號。</p>
 </section>
 
 <section aria-labelledby="faq">
 <h2 id="faq" class="serif">常見問題</h2>
-<details><summary>需要下載 App 嗎？</summary><p>不用。揪好算是網頁，從 LINE 群組的連結直接開啟。</p></details>
-<details><summary>一定要用 LINE 嗎？</summary><p>是的。揪好算用 LINE 登入，也用 LINE 發送結算提醒，所以需要有 LINE 帳號。</p></details>
-<details><summary>帳目資料存在哪裡？</summary><p>存在雲端資料庫，因為群組分帳需要讓所有成員看到同一份帳目，存取以活動成員為單位控管。</p></details>
+<div class="faq">
+<h3>揪好算是什麼？</h3>
+<p>揪好算是 LINE 群組的分帳小工具。出遊、聚餐、共同購物，在群組裡開個活動，大家各自記帳，結算時自動算出誰該付誰多少。</p>
+<h3>需要下載 App 嗎？</h3>
+<p>不用。揪好算是網頁，從 LINE 群組的連結直接開啟。</p>
+<h3>一定要用 LINE 嗎？</h3>
+<p>是的。揪好算用 LINE 登入，也用 LINE 發送結算提醒，所以需要有 LINE 帳號。</p>
+<h3>需要付費嗎？</h3>
+<p>不用，免費使用。</p>
+<h3>怎麼邀請朋友加入活動？</h3>
+<p>用邀請連結把朋友帶進同一個活動，不用每個人各記各的。</p>
+<h3>結算後怎麼提醒大家付款？</h3>
+<p>結算後用 LINE 提醒還沒付款的人，不用自己開口催。</p>
+<h3>帳目資料存在哪裡？</h3>
+<p>存在雲端資料庫，因為群組分帳需要讓所有成員看到同一份帳目，存取以活動成員為單位控管。</p>
+</div>
 </section>
 </main>
 <footer><a href="/">← 回到 YouOwn</a>　·　J.K</footer>
