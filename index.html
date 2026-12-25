@@ -24,10 +24,10 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"YouOwn","url":"https://youown.app/","inLanguage":"zh-Hant-TW"},
-{"@type":"Organization","name":"YouOwn","url":"https://youown.app/","founder":{"@type":"Person","name":"J.K"},"sameAs":["https://www.instagram.com/youown.app/"]},
-{"@type":"MobileApplication","name":"YouOwn 訂位系統","url":"https://youown.app/booking/","operatingSystem":"iOS","applicationCategory":"BusinessApplication","downloadUrl":"https://apps.apple.com/tw/app/id6847119195"},
-{"@type":"MobileApplication","name":"阿嬤聽有無？","url":"https://youown.app/ama/","operatingSystem":"iOS","applicationCategory":"EducationalApplication","downloadUrl":"https://apps.apple.com/tw/app/id6848217630"},
-{"@type":"MobileApplication","name":"YouOwn 帳單管家","url":"https://youown.app/bills/","operatingSystem":"iOS","applicationCategory":"FinanceApplication","downloadUrl":"https://apps.apple.com/tw/app/youown-%E5%B8%B3%E5%96%AE%E7%AE%A1%E5%AE%B6/id6837612326"},
+{"@type":"Organization","name":"YouOwn","url":"https://youown.app/","logo":"https://youown.app/apple-touch-icon.png","email":"support@youown.app","founder":{"@type":"Person","name":"J.K"},"sameAs":["https://www.instagram.com/youown.app/","https://www.threads.com/@youown.app","https://www.youtube.com/@youown_ama"]},
+{"@type":"MobileApplication","name":"YouOwn 訂位系統","url":"https://youown.app/booking/","operatingSystem":"iOS","applicationCategory":"BusinessApplication","downloadUrl":"https://apps.apple.com/tw/app/id6847119195","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}},
+{"@type":"MobileApplication","name":"阿嬤聽有無？","url":"https://youown.app/ama/","operatingSystem":"iOS","applicationCategory":"EducationalApplication","downloadUrl":"https://apps.apple.com/tw/app/id6848217630","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}},
+{"@type":"MobileApplication","name":"YouOwn 帳單管家","url":"https://youown.app/bills/","operatingSystem":"iOS","applicationCategory":"FinanceApplication","downloadUrl":"https://apps.apple.com/tw/app/youown-%E5%B8%B3%E5%96%AE%E7%AE%A1%E5%AE%B6/id6837612326","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"}},
 {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"YouOwn 是什麼？","acceptedAnswer":{"@type":"Answer","text":"YouOwn 是 J.K 在台灣獨立開發的產品品牌，理念是「你的資料，由你掌控」。目前有餐廳訂位系統、信用卡帳單管家、台語口說挑戰「阿嬤聽有無？」、髮線追蹤、揪好算分帳和 T-Minus 火箭倒數小遊戲。"}},{"@type":"Question","name":"YouOwn 帳單管家會把我的帳單上傳到伺服器嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。帳單管家在你的手機上直接讀取電子帳單 PDF，整理好的資料放進你自己的 Google 雲端硬碟，我的伺服器不存你的帳務資料。"}},{"@type":"Question","name":"YouOwn 訂位系統要收費嗎？","acceptedAnswer":{"@type":"Answer","text":"目前完全免費。餐廳會有一個專屬訂位網址，貼在 IG、Google 地圖或官網，客人自己選時段訂位。"}},{"@type":"Question","name":"訂位系統裡客人的資料誰看得到？","acceptedAnswer":{"@type":"Answer","text":"只有餐廳看得到，而且過一段時間會自動清除。客人會收到 Email 確認信，可以自己查看、更改或取消訂位。"}},{"@type":"Question","name":"髮線追蹤的照片存在哪裡？","acceptedAnswer":{"@type":"Answer","text":"留在你自己的手機裡，不會上傳。iPhone 有 App，Android 可以用網頁版。"}},{"@type":"Question","name":"「阿嬤聽有無？」的題庫從哪裡來？","acceptedAnswer":{"@type":"Answer","text":"題庫來自教育部《臺灣台語常用詞辭典》（CC BY-ND 3.0 TW）。看華語題目，用台語講出來，手機裡的阿嬤聽得懂就算過關。"}},{"@type":"Question","name":"YouOwn 的 App 在哪裡下載？","acceptedAnswer":{"@type":"Answer","text":"訂位系統的店家 App、帳單管家和阿嬤聽有無都在台灣 App Store 上架，頁面上各產品的按鈕可以直接前往。"}}]}
 ]}
 </script>
@@ -47,7 +47,7 @@ a{color:inherit}
 .serif{font-family:"Noto Serif TC","Fraunces",serif;font-weight:600}
 header{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0}
 .mark{font:600 24px/1 "Fraunces",serif;letter-spacing:.01em;text-decoration:none}
-.by{color:var(--mute);font-size:14px}
+.by{color:var(--mute);font-size:14px}a.by{text-decoration:none}a.by:hover{text-decoration:underline}
 .hero{padding:88px 0 80px}
 h1{font-size:clamp(36px,7vw,66px);line-height:1.25;margin-bottom:28px}
 h1 em{font-style:normal;color:var(--accent)}
@@ -89,7 +89,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 <div class="wrap">
 <header>
 <a class="mark" href="/">YouOwn</a>
-<span class="by">by J.K</span>
+<a class="by" href="#about">by J.K</a>
 </header>
 <nav class="tabs" aria-label="YouOwn 產品">
 <a class="tab main" href="/booking/">訂位系統</a>
@@ -186,6 +186,10 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;color:var(--mute);fo
 <h3>YouOwn 的 App 在哪裡下載？</h3>
 <p>訂位系統的店家 App、帳單管家和阿嬤聽有無都在台灣 App Store 上架，頁面上各產品的按鈕可以直接前往。</p>
 </div>
+</section>
+<section aria-labelledby="about">
+<h2 id="about" class="serif">關於 J.K</h2>
+<p>我是 J.K，來自台灣，獨立開發 YouOwn 的所有產品。我曾經開過餐廳，也在餐飲相關的科技業服務超過十年，訂位系統就是從這些經驗來的。有任何問題，歡迎寄信到 <a href="mailto:support@youown.app">support@youown.app</a>。</p>
 </section>
 </main>
 

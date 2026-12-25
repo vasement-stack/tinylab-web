@@ -18,7 +18,7 @@
 <link rel="icon" href="/icons/hairline-48.png?v=3" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/icons/hairline-180.png?v=3">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"髮線追蹤","operatingSystem":"iOS","applicationCategory":"LifestyleApplication","inLanguage":["zh-Hant","en"],"installUrl":"https://apps.apple.com/tw/app/id6797518042","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},{"@type":"WebApplication","name":"髮線追蹤 網頁版","url":"https://hairline.youown.app/","operatingSystem":"Android, Web","applicationCategory":"LifestyleApplication","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的照片會被上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。照片只存在你的手機裡，自動對齊也在手機上完成。"}},{"@type":"Question","name":"需要付費嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。功能全部免費，沒有付費牆。想支持開發的話，可以在 App 內自願贊助。"}},{"@type":"Question","name":"為什麼頭頂要用固定的基準照？","acceptedAnswer":{"@type":"Answer","text":"頭頂沒有可靠的對齊參考點，如果每張都對齊上一張，誤差會一張張累積。所以每次都跟同一張基準照對照。"}},{"@type":"Question","name":"Android 可以用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，使用網頁版。用 Chrome 開啟網頁版並安裝到主畫面，就能像 App 一樣使用。目前沒有 Android App。"}},{"@type":"Question","name":"換手機或清除資料會怎樣？","acceptedAnswer":{"@type":"Answer","text":"照片只存在你的手機，清除網站資料或手機遺失就無法復原。請定期匯出 ZIP 備份，換手機時匯入即可還原。"}},{"@type":"Question","name":"這是醫療工具嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。它只幫你把照片拍得一致、方便對照，不提供診斷。擔心脫髮請諮詢皮膚科醫師。"}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"髮線追蹤","url":"https://youown.app/hairline-tracker/","operatingSystem":"iOS","applicationCategory":"LifestyleApplication","inLanguage":["zh-Hant","en"],"installUrl":"https://apps.apple.com/tw/app/id6797518042","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},{"@type":"WebApplication","name":"髮線追蹤 網頁版","url":"https://hairline.youown.app/","operatingSystem":"Android, Web","applicationCategory":"LifestyleApplication","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"publisher":{"@type":"Organization","name":"YouOwn","url":"https://youown.app/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的照片會被上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"不會。照片只存在你的手機裡，自動對齊也在手機上完成。"}},{"@type":"Question","name":"需要付費嗎？","acceptedAnswer":{"@type":"Answer","text":"不用。功能全部免費，沒有付費牆。想支持開發的話，可以在 App 內自願贊助。"}},{"@type":"Question","name":"為什麼頭頂要用固定的基準照？","acceptedAnswer":{"@type":"Answer","text":"頭頂沒有可靠的對齊參考點，如果每張都對齊上一張，誤差會一張張累積。所以每次都跟同一張基準照對照。"}},{"@type":"Question","name":"Android 可以用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以，使用網頁版。用 Chrome 開啟網頁版並安裝到主畫面，就能像 App 一樣使用。目前沒有 Android App。"}},{"@type":"Question","name":"換手機或清除資料會怎樣？","acceptedAnswer":{"@type":"Answer","text":"照片只存在你的手機，清除網站資料或手機遺失就無法復原。請定期匯出 ZIP 備份，換手機時匯入即可還原。"}},{"@type":"Question","name":"這是醫療工具嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。它只幫你把照片拍得一致、方便對照，不提供診斷。擔心脫髮請諮詢皮膚科醫師。"}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +44,7 @@
 <div class="wrap">
 <header>
 <a class="mark" href="/">YouOwn</a>
-<span class="by">by J.K</span>
+<a class="by" href="/#about">by J.K</a>
 </header>
 <nav class="tabs" aria-label="YouOwn 產品">
 <a class="tab main" href="/booking/">訂位系統</a>
@@ -111,7 +111,7 @@
 </div>
 </section>
 </main>
-<footer><a href="/">← 回到 YouOwn</a>　·　J.K</footer>
+<footer><a href="/">← 回到 YouOwn</a>　·　J.K　·　<span style="white-space:nowrap">最後更新：2026 年 12 月</span></footer>
 </div>
 <a class="ig-fab" href="https://www.instagram.com/youown.app/" rel="noopener" aria-label="YouOwn 的 Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg></a>
 </body>
